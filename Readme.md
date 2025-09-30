@@ -83,12 +83,7 @@ This project uses machine learning to predict whether an employee is likely to l
 
 ---
 
-## 👨‍💻 Author
 
-**Srujan Shekar Shetty**  
-Master's in Information Technology and Management, Illinois Tech  
-GitHub: [your GitHub profile]  
-LinkedIn: [your LinkedIn profile]
 
 ---
 
